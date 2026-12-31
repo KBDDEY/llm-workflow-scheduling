@@ -1,0 +1,20 @@
+# report flavor=helium_new2
+# schedule_plan
+# strategy=AdaptiveStrategy adaptive_branch=4
+plan[0] task_id=iterative-4 label=iterative k=1 devices=cuda:0 ports=19100
+plan[1] task_id=parallel-10 label=parallel k=1 devices=cuda:1 ports=19101
+plan[2] task_id=parallel-7 label=parallel k=1 devices=cuda:2 ports=19102
+plan[3] task_id=iterative-2 label=iterative k=1 devices=cuda:3 ports=19103
+plan[4] task_id=parallel-10-repeat1 label=parallel k=1 devices=cuda:3 ports=19103
+plan[5] task_id=parallel-17 label=parallel k=1 devices=cuda:0 ports=19100
+plan[6] task_id=debate-5 label=debate k=1 devices=cuda:2 ports=19102
+# results
+iterative-2 label=iterative k=1 devices=cuda:3 execute_seconds=16.63 wall_start=0.10 wall_end=17.37 sample_index=2
+iterative-4 label=iterative k=1 devices=cuda:0 execute_seconds=17.39 wall_start=0.00 wall_end=18.04 sample_index=4
+parallel-7 label=parallel k=1 devices=cuda:2 execute_seconds=44.87 wall_start=0.10 wall_end=45.53 sample_index=7
+parallel-10 label=parallel k=1 devices=cuda:1 execute_seconds=50.54 wall_start=0.09 wall_end=51.28 sample_index=10
+debate-5 label=debate k=1 devices=cuda:2 execute_seconds=9.20 wall_start=45.53 wall_end=54.78 sample_index=5
+parallel-10-repeat1 label=parallel k=1 devices=cuda:3 execute_seconds=49.20 wall_start=17.37 wall_end=66.63 sample_index=10
+parallel-17 label=parallel k=1 devices=cuda:0 execute_seconds=58.66 wall_start=18.04 wall_end=76.77 sample_index=17
+SUM execute_seconds=246.48
+clearance_seconds=76.77

@@ -1,0 +1,39 @@
+# report flavor=helium_new2
+# schedule_plan
+# strategy=AdaptiveStrategy adaptive_branch=3
+plan[0] task_id=parallel-23 label=parallel k=2 devices=cuda:0,cuda:1 ports=19100,19101
+plan[1] task_id=parallel-6 label=parallel k=1 devices=cuda:2 ports=19102
+plan[2] task_id=parallel-0 label=parallel k=1 devices=cuda:3 ports=19103
+plan[3] task_id=parallel-9 label=parallel k=1 devices=cuda:0 ports=19100
+plan[4] task_id=parallel-5 label=parallel k=1 devices=cuda:1 ports=19101
+plan[5] task_id=iterative-36 label=iterative k=1 devices=cuda:2 ports=19102
+plan[6] task_id=debate-6 label=debate k=1 devices=cuda:2 ports=19102
+# results
+parallel-23 label=parallel k=2 devices=cuda:0,cuda:1 execute_seconds=29.05 wall_start=0.00 wall_end=29.76 sample_index=23
+tail_summary task_id=parallel-23 initial_k=2 final_k=2
+card_allocation task_id=parallel-23 at=0.001315 k=2 devices=cuda:0,cuda:1
+engine_requests task_id=parallel-23 device=cuda:0 count=25
+engine_requests task_id=parallel-23 device=cuda:1 count=25
+parallel-6 label=parallel k=1 devices=cuda:2 execute_seconds=54.63 wall_start=0.09 wall_end=55.43 sample_index=6
+tail_summary task_id=parallel-6 initial_k=1 final_k=1
+card_allocation task_id=parallel-6 at=0.091733 k=1 devices=cuda:2
+engine_requests task_id=parallel-6 device=cuda:2 count=50
+iterative-36 label=iterative k=1 devices=cuda:2 execute_seconds=13.19 wall_start=55.43 wall_end=68.69 sample_index=36
+parallel-0 label=parallel k=1 devices=cuda:3 execute_seconds=73.20 wall_start=0.09 wall_end=73.92 sample_index=0
+tail_summary task_id=parallel-0 initial_k=1 final_k=1
+card_allocation task_id=parallel-0 at=0.094782 k=1 devices=cuda:3
+engine_requests task_id=parallel-0 device=cuda:3 count=50
+parallel-5 label=parallel k=1 devices=cuda:1 execute_seconds=44.25 wall_start=29.76 wall_end=74.06 sample_index=5
+tail_summary task_id=parallel-5 initial_k=1 final_k=1
+card_allocation task_id=parallel-5 at=29.757347 k=1 devices=cuda:1
+engine_requests task_id=parallel-5 device=cuda:1 count=50
+debate-6 label=debate k=1 devices=cuda:2 execute_seconds=9.81 wall_start=68.69 wall_end=78.56 sample_index=6
+parallel-9 label=parallel k=2 devices=cuda:0,cuda:3 execute_seconds=50.18 wall_start=29.76 wall_end=80.45 sample_index=9
+tail_summary task_id=parallel-9 initial_k=1 final_k=2
+card_allocation task_id=parallel-9 at=29.757249 k=1 devices=cuda:0
+card_allocation task_id=parallel-9 at=73.921962 k=2 devices=cuda:0,cuda:3
+engine_requests task_id=parallel-9 device=cuda:0 count=50
+engine_requests task_id=parallel-9 device=cuda:3 count=0
+tail_acceleration=enabled
+SUM execute_seconds=274.31
+clearance_seconds=80.45

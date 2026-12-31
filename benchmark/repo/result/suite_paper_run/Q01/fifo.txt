@@ -1,0 +1,12 @@
+# report flavor=helium2
+# schedule_plan
+# strategy=AllSingleCardStrategy
+plan[0] task_id=parallel-9 label=parallel k=1 devices=cuda:0 ports=19100
+plan[1] task_id=iterative-47 label=iterative k=1 devices=cuda:1 ports=19101
+plan[2] task_id=parallel-5 label=parallel k=1 devices=cuda:2 ports=19102
+# results
+iterative-47 label=iterative k=1 devices=cuda:1 execute_seconds=17.94 wall_start=0.07 wall_end=18.56 sample_index=47
+parallel-5 label=parallel k=1 devices=cuda:2 execute_seconds=45.15 wall_start=0.07 wall_end=45.85 sample_index=5
+parallel-9 label=parallel k=1 devices=cuda:0 execute_seconds=49.69 wall_start=0.00 wall_end=50.30 sample_index=9
+SUM execute_seconds=112.77
+clearance_seconds=50.30

@@ -1,0 +1,26 @@
+# report flavor=helium_new2
+# schedule_plan
+# strategy=AdaptiveStrategy adaptive_branch=4
+plan[0] task_id=parallel-14 label=parallel k=1 devices=cuda:0 ports=19100
+plan[1] task_id=parallel-20 label=parallel k=1 devices=cuda:1 ports=19101
+plan[2] task_id=debate-11 label=debate k=1 devices=cuda:2 ports=19102
+plan[3] task_id=parallel-14-repeat1 label=parallel k=1 devices=cuda:3 ports=19103
+plan[4] task_id=iterative-34 label=iterative k=1 devices=cuda:2 ports=19102
+plan[5] task_id=debate-13 label=debate k=1 devices=cuda:2 ports=19102
+plan[6] task_id=iterative-6 label=iterative k=1 devices=cuda:2 ports=19102
+plan[7] task_id=debate-7 label=debate k=1 devices=cuda:3 ports=19103
+plan[8] task_id=iterative-25 label=iterative k=1 devices=cuda:0 ports=19100
+plan[9] task_id=iterative-14 label=iterative k=1 devices=cuda:1 ports=19101
+# results
+debate-11 label=debate k=1 devices=cuda:2 execute_seconds=13.06 wall_start=0.08 wall_end=13.87 sample_index=11
+iterative-34 label=iterative k=1 devices=cuda:2 execute_seconds=11.57 wall_start=13.87 wall_end=25.51 sample_index=34
+debate-13 label=debate k=1 devices=cuda:2 execute_seconds=10.58 wall_start=25.51 wall_end=36.16 sample_index=13
+parallel-14-repeat1 label=parallel k=1 devices=cuda:3 execute_seconds=44.44 wall_start=0.08 wall_end=45.18 sample_index=14
+parallel-14 label=parallel k=1 devices=cuda:0 execute_seconds=45.43 wall_start=0.00 wall_end=46.09 sample_index=14
+parallel-20 label=parallel k=1 devices=cuda:1 execute_seconds=47.04 wall_start=0.08 wall_end=47.69 sample_index=20
+iterative-6 label=iterative k=1 devices=cuda:2 execute_seconds=20.91 wall_start=36.16 wall_end=57.20 sample_index=6
+debate-7 label=debate k=1 devices=cuda:3 execute_seconds=12.66 wall_start=45.18 wall_end=57.90 sample_index=7
+iterative-14 label=iterative k=1 devices=cuda:1 execute_seconds=12.49 wall_start=47.69 wall_end=60.25 sample_index=14
+iterative-25 label=iterative k=1 devices=cuda:0 execute_seconds=18.48 wall_start=46.09 wall_end=64.63 sample_index=25
+SUM execute_seconds=236.67
+clearance_seconds=64.63

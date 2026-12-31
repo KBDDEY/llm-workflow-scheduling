@@ -1,0 +1,30 @@
+# report flavor=helium_new2
+# schedule_plan
+# strategy=AdaptiveStrategy adaptive_branch=4
+plan[0] task_id=parallel-13 label=parallel k=1 devices=cuda:0 ports=19100
+plan[1] task_id=parallel-4 label=parallel k=1 devices=cuda:1 ports=19101
+plan[2] task_id=parallel-2 label=parallel k=1 devices=cuda:2 ports=19102
+plan[3] task_id=iterative-16 label=iterative k=1 devices=cuda:3 ports=19103
+plan[4] task_id=iterative-43 label=iterative k=1 devices=cuda:3 ports=19103
+plan[5] task_id=parallel-13-repeat1 label=parallel k=1 devices=cuda:3 ports=19103
+plan[6] task_id=parallel-8 label=parallel k=1 devices=cuda:2 ports=19102
+plan[7] task_id=debate-1 label=debate k=1 devices=cuda:0 ports=19100
+plan[8] task_id=iterative-40 label=iterative k=1 devices=cuda:1 ports=19101
+plan[9] task_id=parallel-13-repeat2 label=parallel k=1 devices=cuda:0 ports=19100
+plan[10] task_id=parallel-21 label=parallel k=1 devices=cuda:1 ports=19101
+plan[11] task_id=parallel-19 label=parallel k=1 devices=cuda:3 ports=19103
+# results
+iterative-16 label=iterative k=1 devices=cuda:3 execute_seconds=14.26 wall_start=0.08 wall_end=14.93 sample_index=16
+iterative-43 label=iterative k=1 devices=cuda:3 execute_seconds=13.04 wall_start=14.93 wall_end=28.03 sample_index=43
+parallel-2 label=parallel k=1 devices=cuda:2 execute_seconds=46.82 wall_start=0.08 wall_end=47.46 sample_index=2
+parallel-13 label=parallel k=1 devices=cuda:0 execute_seconds=58.10 wall_start=0.00 wall_end=58.83 sample_index=13
+parallel-4 label=parallel k=1 devices=cuda:1 execute_seconds=58.33 wall_start=0.08 wall_end=59.06 sample_index=4
+debate-1 label=debate k=1 devices=cuda:0 execute_seconds=8.22 wall_start=58.83 wall_end=67.12 sample_index=1
+iterative-40 label=iterative k=1 devices=cuda:1 execute_seconds=16.88 wall_start=59.06 wall_end=76.02 sample_index=40
+parallel-13-repeat1 label=parallel k=1 devices=cuda:3 execute_seconds=58.60 wall_start=28.03 wall_end=86.69 sample_index=13
+parallel-8 label=parallel k=1 devices=cuda:2 execute_seconds=47.93 wall_start=47.46 wall_end=95.46 sample_index=8
+parallel-13-repeat2 label=parallel k=1 devices=cuda:0 execute_seconds=59.07 wall_start=67.12 wall_end=126.26 sample_index=13
+parallel-21 label=parallel k=1 devices=cuda:1 execute_seconds=55.78 wall_start=76.02 wall_end=131.86 sample_index=21
+parallel-19 label=parallel k=1 devices=cuda:3 execute_seconds=48.96 wall_start=86.69 wall_end=135.71 sample_index=19
+SUM execute_seconds=485.99
+clearance_seconds=135.71

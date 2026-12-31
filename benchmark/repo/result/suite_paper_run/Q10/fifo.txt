@@ -1,0 +1,14 @@
+# report flavor=helium2
+# schedule_plan
+# strategy=AllSingleCardStrategy
+plan[0] task_id=debate-24 label=debate k=1 devices=cuda:0 ports=19100
+plan[1] task_id=debate-20 label=debate k=1 devices=cuda:1 ports=19101
+plan[2] task_id=parallel-23 label=parallel k=1 devices=cuda:2 ports=19102
+plan[3] task_id=debate-17 label=debate k=1 devices=cuda:3 ports=19103
+# results
+debate-20 label=debate k=1 devices=cuda:1 execute_seconds=7.94 wall_start=0.09 wall_end=8.84 sample_index=20
+debate-24 label=debate k=1 devices=cuda:0 execute_seconds=8.78 wall_start=0.00 wall_end=9.66 sample_index=24
+debate-17 label=debate k=1 devices=cuda:3 execute_seconds=11.50 wall_start=0.09 wall_end=12.41 sample_index=17
+parallel-23 label=parallel k=1 devices=cuda:2 execute_seconds=46.40 wall_start=0.09 wall_end=47.29 sample_index=23
+SUM execute_seconds=74.63
+clearance_seconds=47.29

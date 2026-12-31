@@ -1,0 +1,120 @@
+1 Q01  P[9] -> I[47] -> P[5]
+  fifo: 50.30 s
+  adaptive: 44.56 s
+  fifo_tail: 42.28 s
+  adaptive_tail: 36.89 s
+
+1 Q02  P[14] -> P[11] -> D[3]
+  fifo: 63.51 s
+  adaptive: 60.86 s
+  fifo_tail: 35.76 s
+  adaptive_tail: 48.10 s
+
+1 Q03  P[12]
+  fifo: 61.00 s
+  adaptive: 29.93 s
+  fifo_tail: 35.50 s
+  adaptive_tail: 29.60 s
+
+1 Q04  P[17]
+  fifo: 61.01 s
+  adaptive: 27.52 s
+  fifo_tail: 36.13 s
+  adaptive_tail: 30.45 s
+
+3 Q05  P[20] -> P[12] -> P[24] -> P[2] -> P[19] -> P[15]
+  fifo: 95.20 s
+  adaptive: 84.51 s
+  fifo_tail: 84.52 s
+  adaptive_tail: 84.13 s
+
+2 Q06  D[3] -> I[37] -> D[9] -> P[18]
+  fifo: 47.13 s
+  adaptive: 30.45 s
+  fifo_tail: 38.81 s
+  adaptive_tail: 29.97 s
+
+2 Q07  D[0] -> D[15] -> P[4] -> P[4] -> I[41]
+  fifo: 60.11 s
+  adaptive: 49.43 s
+  fifo_tail: 51.24 s
+  adaptive_tail: 49.83 s
+
+3 Q08  P[23] -> P[6] -> P[0] -> I[36] -> P[9] -> P[5] -> D[6]
+  fifo: 89.56 s
+  adaptive: 79.80 s
+  fifo_tail: 81.80 s
+  adaptive_tail: 80.45 s
+
+2 Q09  I[49] -> P[9] -> D[15] -> I[39] -> D[23]
+  fifo: 52.87 s
+  adaptive: 31.04 s
+  fifo_tail: 39.52 s
+  adaptive_tail: 30.34 s
+
+2 Q10  D[24] -> D[20] -> P[23] -> D[17]
+  fifo: 47.29 s
+  adaptive: 29.87 s
+  fifo_tail: 35.26 s
+  adaptive_tail: 29.57 s
+
+2 Q11  P[16] -> D[4] -> I[35] -> I[6] -> I[15] -> D[11] -> I[26]
+  fifo: 50.21 s
+  adaptive: 43.06 s
+  fifo_tail: 45.66 s
+  adaptive_tail: 43.33 s
+
+4 Q12  P[14] -> P[20] -> D[11] -> P[14] -> I[34] -> D[13] -> I[6] -> D[7] -> I[25] -> I[14]
+  fifo: 64.42 s
+  adaptive: 64.63 s
+  fifo_tail: 64.95 s
+  adaptive_tail: 63.39 s
+
+4 Q13  I[4] -> P[10] -> P[7] -> I[2] -> P[10] -> P[17] -> D[5]
+  fifo: 76.83 s
+  adaptive: 76.77 s
+  fifo_tail: 72.52 s
+  adaptive_tail: 72.31 s
+
+2 Q14  I[36] -> D[21] -> P[9] -> P[9] -> D[14]
+  fifo: 51.82 s
+  adaptive: 45.99 s
+  fifo_tail: 44.92 s
+  adaptive_tail: 45.61 s
+
+2 Q15  D[21] -> P[18] -> D[21] -> I[15] -> D[7]
+  fifo: 49.27 s
+  adaptive: 30.05 s
+  fifo_tail: 38.56 s
+  adaptive_tail: 30.01 s
+
+2 Q16  D[1] -> P[2] -> P[14] -> I[15]
+  fifo: 48.40 s
+  adaptive: 45.51 s
+  fifo_tail: 36.77 s
+  adaptive_tail: 45.82 s
+
+3 Q17  P[12] -> P[22] -> P[23] -> P[20] -> P[24] -> P[11] -> P[4] -> P[18] -> P[19]
+  fifo: 139.54 s
+  adaptive: 131.89 s
+  fifo_tail: 131.78 s
+  adaptive_tail: 125.45 s
+
+4 Q18  P[13] -> D[3] -> P[10] -> I[38] -> P[6] -> P[2]
+  fifo: 67.91 s
+  adaptive: 68.26 s
+  fifo_tail: 66.54 s
+  adaptive_tail: 66.44 s
+
+4 Q19  P[13] -> P[4] -> P[2] -> I[16] -> I[43] -> P[13] -> P[8] -> D[1] -> I[40] -> P[13] -> P[21] -> P[19]
+  fifo: 133.15 s
+  adaptive: 135.71 s
+  fifo_tail: 131.30 s
+  adaptive_tail: 134.01 s
+
+4 Q20  P[23] -> P[1] -> P[7] -> P[0] -> P[0] -> P[18] -> P[18] -> P[23] -> P[10] -> P[7] -> P[14]
+  fifo: 165.81 s
+  adaptive: 166.24 s
+  fifo_tail: 154.16 s
+  adaptive_tail: 155.62 s
+

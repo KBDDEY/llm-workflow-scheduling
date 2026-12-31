@@ -1,0 +1,36 @@
+# report flavor=helium_new2
+# schedule_plan
+# strategy=AdaptiveStrategy adaptive_branch=4
+plan[0] task_id=parallel-14 label=parallel k=1 devices=cuda:0 ports=19100
+plan[1] task_id=parallel-20 label=parallel k=1 devices=cuda:1 ports=19101
+plan[2] task_id=debate-11 label=debate k=1 devices=cuda:2 ports=19102
+plan[3] task_id=parallel-14-repeat1 label=parallel k=1 devices=cuda:3 ports=19103
+plan[4] task_id=iterative-34 label=iterative k=1 devices=cuda:2 ports=19102
+plan[5] task_id=debate-13 label=debate k=1 devices=cuda:2 ports=19102
+plan[6] task_id=iterative-6 label=iterative k=1 devices=cuda:2 ports=19102
+plan[7] task_id=debate-7 label=debate k=1 devices=cuda:3 ports=19103
+plan[8] task_id=iterative-25 label=iterative k=1 devices=cuda:0 ports=19100
+plan[9] task_id=iterative-14 label=iterative k=1 devices=cuda:1 ports=19101
+# results
+debate-11 label=debate k=1 devices=cuda:2 execute_seconds=13.30 wall_start=0.10 wall_end=14.08 sample_index=11
+iterative-34 label=iterative k=1 devices=cuda:2 execute_seconds=12.09 wall_start=14.08 wall_end=26.23 sample_index=34
+debate-13 label=debate k=1 devices=cuda:2 execute_seconds=10.54 wall_start=26.23 wall_end=36.84 sample_index=13
+parallel-14-repeat1 label=parallel k=1 devices=cuda:3 execute_seconds=43.57 wall_start=0.10 wall_end=44.34 sample_index=14
+tail_summary task_id=parallel-14-repeat1 initial_k=1 final_k=1
+card_allocation task_id=parallel-14-repeat1 at=0.100180 k=1 devices=cuda:3
+engine_requests task_id=parallel-14-repeat1 device=cuda:3 count=50
+parallel-14 label=parallel k=1 devices=cuda:0 execute_seconds=44.22 wall_start=0.00 wall_end=44.92 sample_index=14
+tail_summary task_id=parallel-14 initial_k=1 final_k=1
+card_allocation task_id=parallel-14 at=0.001367 k=1 devices=cuda:0
+engine_requests task_id=parallel-14 device=cuda:0 count=50
+parallel-20 label=parallel k=1 devices=cuda:1 execute_seconds=46.90 wall_start=0.10 wall_end=47.66 sample_index=20
+tail_summary task_id=parallel-20 initial_k=1 final_k=1
+card_allocation task_id=parallel-20 at=0.099722 k=1 devices=cuda:1
+engine_requests task_id=parallel-20 device=cuda:1 count=50
+debate-7 label=debate k=1 devices=cuda:3 execute_seconds=13.22 wall_start=44.34 wall_end=57.63 sample_index=7
+iterative-6 label=iterative k=1 devices=cuda:2 execute_seconds=21.01 wall_start=36.84 wall_end=57.90 sample_index=6
+iterative-14 label=iterative k=1 devices=cuda:1 execute_seconds=12.44 wall_start=47.66 wall_end=60.16 sample_index=14
+iterative-25 label=iterative k=1 devices=cuda:0 execute_seconds=18.42 wall_start=44.92 wall_end=63.39 sample_index=25
+tail_acceleration=enabled
+SUM execute_seconds=235.71
+clearance_seconds=63.39

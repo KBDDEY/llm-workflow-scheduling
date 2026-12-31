@@ -1,0 +1,14 @@
+# report flavor=helium_new2
+# schedule_plan
+# strategy=AdaptiveStrategy adaptive_branch=1
+plan[0] task_id=parallel-17 label=parallel k=3 devices=cuda:0,cuda:1,cuda:2 ports=19100,19101,19102
+# results
+parallel-17 label=parallel k=3 devices=cuda:0,cuda:1,cuda:2 execute_seconds=29.77 wall_start=0.00 wall_end=30.45 sample_index=17
+tail_summary task_id=parallel-17 initial_k=3 final_k=3
+card_allocation task_id=parallel-17 at=0.001265 k=3 devices=cuda:0,cuda:1,cuda:2
+engine_requests task_id=parallel-17 device=cuda:0 count=17
+engine_requests task_id=parallel-17 device=cuda:1 count=17
+engine_requests task_id=parallel-17 device=cuda:2 count=16
+tail_acceleration=enabled
+SUM execute_seconds=29.77
+clearance_seconds=30.45

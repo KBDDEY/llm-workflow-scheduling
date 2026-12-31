@@ -1,0 +1,591 @@
+{
+  "total_cards": 4,
+  "queues": [
+    {
+      "queue_id": "Q01",
+      "group": "small_update",
+      "tasks": [
+        [
+          "parallel",
+          9
+        ],
+        [
+          "iterative",
+          47
+        ],
+        [
+          "parallel",
+          5
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q02",
+      "group": "small_update",
+      "tasks": [
+        [
+          "parallel",
+          14
+        ],
+        [
+          "parallel",
+          11
+        ],
+        [
+          "debate",
+          3
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q03",
+      "group": "small_update",
+      "tasks": [
+        [
+          "parallel",
+          12
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q04",
+      "group": "small_update",
+      "tasks": [
+        [
+          "parallel",
+          17
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q05",
+      "group": "mixed",
+      "tasks": [
+        [
+          "parallel",
+          20
+        ],
+        [
+          "parallel",
+          12
+        ],
+        [
+          "parallel",
+          24
+        ],
+        [
+          "parallel",
+          2
+        ],
+        [
+          "parallel",
+          19
+        ],
+        [
+          "parallel",
+          15
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q06",
+      "group": "mixed",
+      "tasks": [
+        [
+          "debate",
+          3
+        ],
+        [
+          "iterative",
+          37
+        ],
+        [
+          "debate",
+          9
+        ],
+        [
+          "parallel",
+          18
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q07",
+      "group": "mixed",
+      "tasks": [
+        [
+          "debate",
+          0
+        ],
+        [
+          "debate",
+          15
+        ],
+        [
+          "parallel",
+          4
+        ],
+        [
+          "parallel",
+          4
+        ],
+        [
+          "iterative",
+          41
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q08",
+      "group": "mixed",
+      "tasks": [
+        [
+          "parallel",
+          23
+        ],
+        [
+          "parallel",
+          6
+        ],
+        [
+          "parallel",
+          0
+        ],
+        [
+          "iterative",
+          36
+        ],
+        [
+          "parallel",
+          9
+        ],
+        [
+          "parallel",
+          5
+        ],
+        [
+          "debate",
+          6
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q09",
+      "group": "mixed",
+      "tasks": [
+        [
+          "iterative",
+          49
+        ],
+        [
+          "parallel",
+          9
+        ],
+        [
+          "debate",
+          15
+        ],
+        [
+          "iterative",
+          39
+        ],
+        [
+          "debate",
+          23
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q10",
+      "group": "mixed",
+      "tasks": [
+        [
+          "debate",
+          24
+        ],
+        [
+          "debate",
+          20
+        ],
+        [
+          "parallel",
+          23
+        ],
+        [
+          "debate",
+          17
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q11",
+      "group": "mixed",
+      "tasks": [
+        [
+          "parallel",
+          16
+        ],
+        [
+          "debate",
+          4
+        ],
+        [
+          "iterative",
+          35
+        ],
+        [
+          "iterative",
+          6
+        ],
+        [
+          "iterative",
+          15
+        ],
+        [
+          "debate",
+          11
+        ],
+        [
+          "iterative",
+          26
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q12",
+      "group": "mixed",
+      "tasks": [
+        [
+          "parallel",
+          14
+        ],
+        [
+          "parallel",
+          20
+        ],
+        [
+          "debate",
+          11
+        ],
+        [
+          "parallel",
+          14
+        ],
+        [
+          "iterative",
+          34
+        ],
+        [
+          "debate",
+          13
+        ],
+        [
+          "iterative",
+          6
+        ],
+        [
+          "debate",
+          7
+        ],
+        [
+          "iterative",
+          25
+        ],
+        [
+          "iterative",
+          14
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q13",
+      "group": "mixed",
+      "tasks": [
+        [
+          "iterative",
+          4
+        ],
+        [
+          "parallel",
+          10
+        ],
+        [
+          "parallel",
+          7
+        ],
+        [
+          "iterative",
+          2
+        ],
+        [
+          "parallel",
+          10
+        ],
+        [
+          "parallel",
+          17
+        ],
+        [
+          "debate",
+          5
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q14",
+      "group": "mixed",
+      "tasks": [
+        [
+          "iterative",
+          36
+        ],
+        [
+          "debate",
+          21
+        ],
+        [
+          "parallel",
+          9
+        ],
+        [
+          "parallel",
+          9
+        ],
+        [
+          "debate",
+          14
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q15",
+      "group": "mixed",
+      "tasks": [
+        [
+          "debate",
+          21
+        ],
+        [
+          "parallel",
+          18
+        ],
+        [
+          "debate",
+          21
+        ],
+        [
+          "iterative",
+          15
+        ],
+        [
+          "debate",
+          7
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q16",
+      "group": "mixed",
+      "tasks": [
+        [
+          "debate",
+          1
+        ],
+        [
+          "parallel",
+          2
+        ],
+        [
+          "parallel",
+          14
+        ],
+        [
+          "iterative",
+          15
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q17",
+      "group": "parallel_heavy",
+      "tasks": [
+        [
+          "parallel",
+          12
+        ],
+        [
+          "parallel",
+          22
+        ],
+        [
+          "parallel",
+          23
+        ],
+        [
+          "parallel",
+          20
+        ],
+        [
+          "parallel",
+          24
+        ],
+        [
+          "parallel",
+          11
+        ],
+        [
+          "parallel",
+          4
+        ],
+        [
+          "parallel",
+          18
+        ],
+        [
+          "parallel",
+          19
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q18",
+      "group": "parallel_heavy",
+      "tasks": [
+        [
+          "parallel",
+          13
+        ],
+        [
+          "debate",
+          3
+        ],
+        [
+          "parallel",
+          10
+        ],
+        [
+          "iterative",
+          38
+        ],
+        [
+          "parallel",
+          6
+        ],
+        [
+          "parallel",
+          2
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q19",
+      "group": "parallel_heavy",
+      "tasks": [
+        [
+          "parallel",
+          13
+        ],
+        [
+          "parallel",
+          4
+        ],
+        [
+          "parallel",
+          2
+        ],
+        [
+          "iterative",
+          16
+        ],
+        [
+          "iterative",
+          43
+        ],
+        [
+          "parallel",
+          13
+        ],
+        [
+          "parallel",
+          8
+        ],
+        [
+          "debate",
+          1
+        ],
+        [
+          "iterative",
+          40
+        ],
+        [
+          "parallel",
+          13
+        ],
+        [
+          "parallel",
+          21
+        ],
+        [
+          "parallel",
+          19
+        ]
+      ]
+    },
+    {
+      "queue_id": "Q20",
+      "group": "parallel_heavy",
+      "tasks": [
+        [
+          "parallel",
+          23
+        ],
+        [
+          "parallel",
+          1
+        ],
+        [
+          "parallel",
+          7
+        ],
+        [
+          "parallel",
+          0
+        ],
+        [
+          "parallel",
+          0
+        ],
+        [
+          "parallel",
+          18
+        ],
+        [
+          "parallel",
+          18
+        ],
+        [
+          "parallel",
+          23
+        ],
+        [
+          "parallel",
+          10
+        ],
+        [
+          "parallel",
+          7
+        ],
+        [
+          "parallel",
+          14
+        ]
+      ]
+    }
+  ],
+  "devices": [
+    "cuda:0",
+    "cuda:1",
+    "cuda:2",
+    "cuda:3"
+  ]
+}

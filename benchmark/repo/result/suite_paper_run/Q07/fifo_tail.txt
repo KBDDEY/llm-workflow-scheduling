@@ -1,0 +1,27 @@
+# report flavor=helium_new2
+# schedule_plan
+# strategy=AllSingleCardStrategy
+plan[0] task_id=debate-0 label=debate k=1 devices=cuda:0 ports=19100
+plan[1] task_id=debate-15 label=debate k=1 devices=cuda:1 ports=19101
+plan[2] task_id=parallel-4 label=parallel k=1 devices=cuda:2 ports=19102
+plan[3] task_id=parallel-4-repeat1 label=parallel k=1 devices=cuda:3 ports=19103
+plan[4] task_id=iterative-41 label=iterative k=1 devices=cuda:1 ports=19101
+# results
+debate-15 label=debate k=1 devices=cuda:1 execute_seconds=10.50 wall_start=0.09 wall_end=11.16 sample_index=15
+debate-0 label=debate k=1 devices=cuda:0 execute_seconds=10.92 wall_start=0.00 wall_end=11.58 sample_index=0
+iterative-41 label=iterative k=1 devices=cuda:1 execute_seconds=13.70 wall_start=11.16 wall_end=24.93 sample_index=41
+parallel-4-repeat1 label=parallel k=2 devices=cuda:3,cuda:0 execute_seconds=44.14 wall_start=0.09 wall_end=44.89 sample_index=4
+tail_summary task_id=parallel-4-repeat1 initial_k=1 final_k=2
+card_allocation task_id=parallel-4-repeat1 at=0.093541 k=1 devices=cuda:3
+card_allocation task_id=parallel-4-repeat1 at=11.581223 k=2 devices=cuda:3,cuda:0
+engine_requests task_id=parallel-4-repeat1 device=cuda:3 count=44
+engine_requests task_id=parallel-4-repeat1 device=cuda:0 count=6
+parallel-4 label=parallel k=2 devices=cuda:2,cuda:1 execute_seconds=50.58 wall_start=0.09 wall_end=51.24 sample_index=4
+tail_summary task_id=parallel-4 initial_k=1 final_k=2
+card_allocation task_id=parallel-4 at=0.093308 k=1 devices=cuda:2
+card_allocation task_id=parallel-4 at=24.931110 k=2 devices=cuda:2,cuda:1
+engine_requests task_id=parallel-4 device=cuda:2 count=47
+engine_requests task_id=parallel-4 device=cuda:1 count=3
+tail_acceleration=enabled
+SUM execute_seconds=129.84
+clearance_seconds=51.24
