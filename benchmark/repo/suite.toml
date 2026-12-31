@@ -1,0 +1,10 @@
+# Run from the benchmark directory:
+# PYTHONPATH=../src:. ../.venv/bin/python -m repo --suite results/paper_run
+# Run the saved paper dataset by default. Use a new output directory for each run.
+# Add --dataset repo/datasets/dataset.json to select a saved dataset explicitly.
+
+# Set devices to the four GPUs available on the experiment server.
+devices = ["cuda:0", "cuda:1", "cuda:2", "cuda:3"]
+
+# Fixed input dataset, relative to this TOML file.
+dataset = "datasets/dataset.json"

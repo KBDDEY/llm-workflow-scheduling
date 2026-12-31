@@ -1,0 +1,6 @@
+[submodule "src/vllm"]
+	path = src/vllm
+	url = https://github.com/kaiitunnz/vllm.git
+[submodule "src/LMCache"]
+	path = src/LMCache
+	url = https://github.com/kaiitunnz/LMCache.git
